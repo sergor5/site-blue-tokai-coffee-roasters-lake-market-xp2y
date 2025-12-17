@@ -1,0 +1,1 @@
+// JavaScript is embedded in the HTML file for single-file deployment simplicity on Cloudflare Pages.
